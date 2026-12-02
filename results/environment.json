@@ -1,0 +1,22 @@
+{
+  "python": "3.13.13",
+  "torch": "2.15.0+cpu",
+  "sklearn": "1.9.0",
+  "numpy": "2.5.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "device": "CPU",
+  "threads": 4,
+  "n_train": 1077,
+  "n_val": 360,
+  "n_test": 360,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "svm_C": 10,
+  "dataset_sha256": "8b3b6ae90863430bdef06a3f7d1ec2f6a905a53d3375655b18cf63780ad98772",
+  "script_sha256": "849e521e4a419944be0374ea44abe0b056311f87070a6229b3729d0323956358"
+}
