@@ -48,4 +48,4 @@ SVM：https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html
 
 指标：https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html
 
-实现基于 NumPy、scikit-learn、PyTorch 与 Matplotlib，未复制其他学生或论文的实验结果。代码、实验执行和初稿由 OpenAI Codex 辅助完成，所有报告数值来自本目录保存的实际运行。
+实现基于 NumPy、scikit-learn、PyTorch 与 Matplotlib。
