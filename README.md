@@ -24,7 +24,6 @@ python -m venv .venv
 
 `experiment.py` 默认使用 CPU 四线程，不依赖 GPU。重新运行会覆盖 results 中同名结果。本次实测约几十秒完成训练，首次安装依赖需要更久；训练时间会随机器变化。数据由 scikit-learn 自带，无需另外下载。
 
-Word 报告由 `build_report.py` 从结果生成，需要 python-docx。它不属于分类实验所必需的依赖。训练结果变化后应重新生成报告，并检查文字解释是否仍然匹配结果。
 
 
 
